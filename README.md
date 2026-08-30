@@ -22,7 +22,7 @@ Ouvre `build.py` et modifie ces deux lignes en haut du fichier :
 
 ```python
 SCRIPT_A_COMPILER = "todo_gui.py"       # le script Python à transformer en .exe
-NOM_EXE = "GestionnaireTaches"          # le nom de l'exécutable final
+NOM_EXE = "BaseDeDonnées"          # le nom de l'exécutable final
 ```
 
 ### 3. Lancer la compilation
