@@ -1,14 +1,3 @@
-"""
-Script de compilation : transforme todo_gui.py en un .exe autonome.
-
-Prérequis :
-    pip install pyinstaller
-
-Utilisation :
-    python build.py
-
-Le .exe final se trouve ensuite dans le dossier dist/.
-"""
 
 import subprocess
 import sys
@@ -16,7 +5,7 @@ import shutil
 from pathlib import Path
 
 SCRIPT_A_COMPILER = "Mettez ce que vous voulez compiler ici (ex: todo_gui.py)"  #changez ce nom pour le script que vous voulez compiler
-NOM_EXE = "GestionnaireTaches" # optionnel : mets ici le chemin d'un .ico si tu en as un
+NOM_EXE = "Mettez ce que vous voulez compiler ici" # optionnel : mets ici le chemin d'un .ico si tu en as un
 
 
 def verifier_pyinstaller():
@@ -46,7 +35,7 @@ def compiler():
     """Lance PyInstaller avec les bonnes options."""
     if not Path(SCRIPT_A_COMPILER).exists():
         print(f"Erreur : '{SCRIPT_A_COMPILER}' est introuvable dans ce dossier.")
-        print("Place ce script build.py dans le même dossier que todo_gui.py.")
+        print("Place ce script build.py dans le même dossier que le fichier a compiler.")
         return False
 
     commande = [
